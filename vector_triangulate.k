@@ -1,7 +1,7 @@
 namespace vector_triangulate;
 
 import std;
-import .internal.core;
+import .internal.vector_triangulate_core;
 
 struct TriangulateResult {
     ok:             bool = false,
@@ -25,7 +25,7 @@ fn triangulate(xs: const i64[:], ys: const i64[:], n: i64) -> TriangulateResult 
     if xs.len < n || ys.len < n {
         return TriangulateResult { ok: false, rc: 1, .. };
     }
-    let a2 = core::shoelace_area2(xs, ys, n);
+    let a2 = vector_triangulate_core::shoelace_area2(xs, ys, n);
     if a2 == 0 {
         return TriangulateResult { ok: false, rc: 2, .. };
     }

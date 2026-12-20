@@ -1,4 +1,4 @@
-namespace core;
+namespace vector_triangulate_core;
 
 import std;
 
