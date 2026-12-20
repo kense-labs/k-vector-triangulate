@@ -1,6 +1,6 @@
 # k-vector-triangulate
 
-K1453 · 平面三角剖分 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1453 · 平面三角剖分 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 简单多边形三角剖分与鞋带面积计算器，验证顶点数 >= 3 且非共线退化，输出精确 n-2 三角形数与二倍有向面积。
 
@@ -11,7 +11,7 @@ K1453 · 平面三角剖分 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import vector_triangulate;`：
 
 ```sh
-k add kense-labs/k-vector-triangulate --version "^0.1.0"
+k add kense-labs/k-vector-triangulate --version "^0.1.1"
 k lock
 k audit
 ```
