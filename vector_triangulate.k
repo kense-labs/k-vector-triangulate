@@ -11,14 +11,14 @@ struct TriangulateResult {
     ccw:            bool = false,
 }
 
-fn triangulate_diagnostic(rc: i64) -> const u8[:] {
+inline fn triangulate_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_vertex_count"; }
     if rc == 2 { return "degenerate_zero_area_polygon"; }
     return "unknown_error";
 }
 
-fn triangulate(xs: const i64[:], ys: const i64[:], n: i64) -> TriangulateResult {
+inline fn triangulate(xs: const i64[:], ys: const i64[:], n: i64) -> TriangulateResult {
     if n < 3 || n > 16 {
         return TriangulateResult { ok: false, rc: 1, .. };
     }
